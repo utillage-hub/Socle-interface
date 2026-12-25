@@ -11,7 +11,7 @@ Aucune donnée réelle dans ce dépôt. Jamais « Camille » comme prénom d'exe
 
 - Modifier `src/` (modules numérotés, concaténés dans une seule fonction), jamais `dist/` :
   lancer `python3 outils/construire.py`.
-- Après chaque changement : `python3 tests/essai_clavier.py`.
+- Après chaque changement : `python3 tests/essai_clavier.py` et `python3 tests/essai_gestes.py`.
 - Le code Android commun est dans `java/fr/utillage/socle/`.
 - **Demander avant de créer un APK.**
 
