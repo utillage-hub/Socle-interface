@@ -10,6 +10,7 @@ Dépôt de référence : toute correction se fait ici, puis `dist/socle.js` (et 
 | Appui long pour déplacer (`Socle.deplacable`, `Socle.ordre`) | 0.3.0 |
 | Retour tactile (`Socle.vibrer`) | 0.3.0 |
 | Thème et couleurs (`Socle.theme`, `Socle.couleur`) | 0.3.0 |
+| Ressort commun (`Socle.ressort`) | 0.4.0 |
 | Recherche, moteur 3D prudent | à sortir de la Caisse à Outils |
 
 - `src/` : le code. `dist/socle.js` : fabriqué par `python3 outils/construire.py`, jamais modifié à la main.
