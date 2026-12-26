@@ -13,7 +13,7 @@
     const m = VIB.ms; if (!m) return false;
     return lancer(genre === 'long' ? [m * 2, 40, m * 2, 40, m * 2] : genre === 'ok' ? [m, 30, m] : [m]);
   };
-  Socle.vibrer.regler = function (o) { if (o && 'ms' in o) VIB.ms = Math.max(0, Math.min(60, +o.ms || 0)); if (o && 'pont' in o) VIB.pont = o.pont; return Object.assign({}, VIB); };
+  Socle.vibrer.regler = function (o) { if (o && 'ms' in o) VIB.ms = Math.max(0, Math.min(150, +o.ms || 0)); if (o && 'pont' in o) VIB.pont = o.pont; return Object.assign({}, VIB); };
   Socle.vibrer.dispo = function () { const P = pontVib(); if (P) { try { return typeof P.peutVibrer === 'function' ? !!P.peutVibrer() : true; } catch (e) { return true; } } return !!navigator.vibrate; };
   Socle.vibrer.tester = function () { return lancer([160]); };
-  Socle.vibrer.NIVEAUX = [[0, 'Désactivé'], [4, 'Très léger'], [7, 'Léger'], [12, 'Moyen'], [20, 'Fort'], [35, 'Très fort']];
+  Socle.vibrer.NIVEAUX = [[0, 'Désactivé'], [4, 'Très léger'], [7, 'Léger'], [12, 'Moyen'], [20, 'Fort'], [35, 'Très fort'], [60, 'Maximum']];

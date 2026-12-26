@@ -34,7 +34,7 @@
     function bouge(x, y) {
       if (lp && Math.hypot(x - lp.x, y - lp.y) > (ligne ? 10 : 12)) annule();
       if (!drag) return true;
-      const autres = elements().filter(e => e !== drag.b); let cible = null;
+      const autres = elements().filter(e => e !== drag.b && e.getClientRects().length); let cible = null;
       for (let i = 0; i < autres.length; i++) {
         const r = autres[i].getBoundingClientRect();
         if (ligne ? x < r.left + r.width / 2 : (y < r.top || (y <= r.bottom && x < r.left + r.width / 2))) { cible = autres[i]; break; }
